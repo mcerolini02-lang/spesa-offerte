@@ -1,5 +1,5 @@
 {
-  "run_date": "2026-12-04",
+  "run_date": "2026-12-10",
   "sources": {
     "esselunga": {
       "store": "Esselunga Pioltello",
@@ -11,7 +11,7 @@
         "https://www.esselunga.it/it-it/promozioni/volantini.html"
       ],
       "errors": [
-        "Asset https://www.esselunga.it/media/asset/wave/breadcrumb_wave_bg_1400.svg: UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7cbe7f868fe0>"
+        "Asset https://www.esselunga.it/media/asset/wave/breadcrumb_wave_bg_1400.svg: UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x74b10a9ad350>"
       ]
     },
     "iperal": {
@@ -26,7 +26,7 @@
         "https://cataloghi.iperal.it/books/Promo23_Natale_def/#p=1",
         "https://cataloghi.iperal.it/books/Promo22_Giocattolo_def/#p=1",
         "https://cataloghi.iperal.it/books/Promo24_IdeeRegaloFood_def2/#p=1",
-        "https://cataloghi.iperal.it/books/Expert-1-10-dicembre/#p=1",
+        "https://cataloghi.iperal.it/books/Expert-sottoprezzo/#p=1",
         "https://cataloghi.iperal.it/books/Promo24Bis_Viaggi_def/#p=1",
         "https://cataloghi.iperal.it/books/ifpi/#p=1"
       ],
@@ -56,7 +56,7 @@
     "md": {
       "store": "MD Cernusco sul Naviglio - Via Torino 45",
       "documents": 13,
-      "assets": 22,
+      "assets": 24,
       "offers": 0,
       "visited_urls": [
         "https://www.mdspa.it/volantino/"
@@ -65,28 +65,28 @@
     },
     "lidl": {
       "store": "Lidl Pioltello - Via Giorgio Amendola 13",
-      "documents": 55,
-      "assets": 114,
-      "offers": 0,
+      "documents": 59,
+      "assets": 122,
+      "offers": 1,
       "visited_urls": [
         "https://www.lidl.it/s/it-IT/ricerca-negozio/pioltello-mi/via-giorgio-amendola-13/",
         "https://www.lidl.it/",
         "https://www.lidl.it/c/volantino-lidl/s10018048",
         "https://www.lidl.it/c/cibo-e-bevande/s10068374",
         "https://www.lidl.it/h/formaggi-latticini-e-uova/h10095761",
-        "https://www.lidl.it/l/it/volantini/offerte-valide-dal-3-12-al-9-12-volantino-settimanale-KA/view/flyer/page/1",
-        "https://www.lidl.it/l/it/volantini/offerte-valide-dal-3-12-al-9-12-fresca-e-conveniente/view/flyer/page/1",
+        "https://www.lidl.it/h/bevande/h10071022",
+        "https://www.lidl.it/l/it/volantini/offerte-valide-dal-10-12-al-16-12-volantino-settimanale-KA/view/flyer/page/1",
         "https://www.lidl.it/l/it/volantini/ispirazioni-idee-e-novita-godersi-il-natale-vale-davvero/view/flyer/page/1",
         "https://www.lidl.it/l/it/volantini/scopri-tutte-le-offerte-il-tuo-inverno-vale-davvero/view/flyer/page/1",
         "https://www.lidl.it/l/it/volantini/prezzi-bloccati-fino-a-fine-anno-a-natale-da-lidl-scendono-i-prezzi/view/flyer/page/1",
         "https://www.lidl.it/l/it/volantini/fatti-numeri-e-storie-magazine-di-sostenibilita/view/flyer/page/1",
+        "https://www.lidl.it/l/it/volantini/offerte-valide-dal-10-12-al-16-12-fresca-e-conveniente/view/flyer/page/1",
         "https://www.lidl.it/l/it/volantini/mercatini-e-wellness-lidl-viaggi/view/flyer/page/1",
         "https://www.lidl.it/l/it/volantini/i-viaggi-del-mese-lidl-viaggi-728e17/view/flyer/page/1",
-        "https://accounts.lidl.com/Account/Login?ReturnUrl=%2Fconnect%2Fauthorize%2Fcallback%3Fcountry_code%3DIT%26response_type%3Dcode%26client_id%3Ditalyretailclient%26scope%3Dopenid%2520profile%2520Lidl.Authentication%2520offline_access%26state%3D4iNqxX0rmgO0r-7o54ARBGt4hRt5eAWw5EoB--u3WDs%253D%26redirect_uri%3Dhttps%253A%252F%252Fwww.lidl.it%252Fuser-api%252Fsignin-oidc%26nonce%3DrzVBUhCWo_TaBtqBmnu9CK1j-v_QwIQ6QRwBjLKJ1sU%26code_challenge%3Dlapf5gjvwNq1kTq539pYGJv2Beci-G5mFimpgVe5688%26code_challenge_method%3DS256%26step%3Dlogin%26language%3Dit-IT%26transaction_id%3D43e41353-0bfb-4f65-b4b3-40aa38f15720",
-        "https://www.lidl.it/c/store/super-offerte-kw-49-26/a10107894",
-        "https://www.lidl.it/c/store/lidl-mega-offerte-kw-49-26/a10107893",
-        "https://www.lidl.it/l/it/volantini/offerte-valide-dal-3-12-al-9-12-volantino-settimanale-NAZ/view/flyer/page/1",
-        "https://www.lidl.it/l/it/volantini/offerte-valide-dal-3-12-al-9-12-offerte-speciali-vimodrone/view/flyer/page/1"
+        "https://accounts.lidl.com/Account/Login?ReturnUrl=%2Fconnect%2Fauthorize%2Fcallback%3Fcountry_code%3DIT%26response_type%3Dcode%26client_id%3Ditalyretailclient%26scope%3Dopenid%2520profile%2520Lidl.Authentication%2520offline_access%26state%3DVC2mwV2Lj0na94-HSRrGLy9NhNurrB0AWeJoffaT_oA%253D%26redirect_uri%3Dhttps%253A%252F%252Fwww.lidl.it%252Fuser-api%252Fsignin-oidc%26nonce%3DygC-W3mULB_xOanxc04kCJiUa0wfKfF7kHjJXlWt-Gs%26code_challenge%3Do9-SxJKIiSs1dV9EHJgV3M-mElQIZLHP2hGp28nTyIw%26code_challenge_method%3DS256%26step%3Dlogin%26language%3Dit-IT%26transaction_id%3D7028e38c-4dfe-4d8d-b3e5-73d2bbd76c18#login",
+        "https://www.lidl.it/c/store/super-offerte-kw-50-26/a10108362",
+        "https://www.lidl.it/c/store/lidl-mega-offerte-kw-50-26/a10108361",
+        "https://www.lidl.it/l/it/volantini/offerte-valide-dal-10-12-al-16-12-volantino-settimanale-NAZ/view/flyer/page/1"
       ],
       "errors": []
     }
