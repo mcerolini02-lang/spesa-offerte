@@ -1,36 +1,28 @@
 {
-  "run_date": "2026-12-15",
+  "run_date": "2026-12-17",
   "sources": {
     "esselunga": {
       "store": "Esselunga Pioltello",
       "documents": 17,
-      "assets": 30,
+      "assets": 29,
       "offers": 0,
       "visited_urls": [
         "https://www.esselunga.it/it-it/promozioni/volantini.html",
         "https://www.esselunga.it/it-it/promozioni/volantini.html"
       ],
       "errors": [
-        "Asset https://www.esselunga.it/media/asset/wave/breadcrumb_wave_bg_1400.svg: UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7fc32158d350>"
+        "Asset https://www.esselunga.it/media/asset/wave/breadcrumb_wave_bg_1400.svg: UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7ce4ca792fc0>"
       ]
     },
     "iperal": {
       "store": "Iperal Vimodrone",
-      "documents": 43,
-      "assets": 68,
+      "documents": 0,
+      "assets": 0,
       "offers": 0,
-      "visited_urls": [
-        "https://www.iperal.it/promozioni/",
-        "https://www.iperal.it/promozioni/#content",
-        "https://cataloghi.iperal.it/books/CATALOGO-NATALE-2026/#p=1",
-        "https://cataloghi.iperal.it/books/Promo23_Natale_def/#p=1",
-        "https://cataloghi.iperal.it/books/Promo22_Giocattolo_def/#p=1",
-        "https://cataloghi.iperal.it/books/Promo24_IdeeRegaloFood_def2/#p=1",
-        "https://cataloghi.iperal.it/books/Expert-sottoprezzo/#p=1",
-        "https://cataloghi.iperal.it/books/Promo24Bis_Viaggi_def/#p=1",
-        "https://cataloghi.iperal.it/books/ifpi/#p=1"
-      ],
-      "errors": []
+      "visited_urls": [],
+      "errors": [
+        "Errore su https://www.iperal.it/promozioni/: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.iperal.it/promozioni/\nCall log:\n  - navigating to \"https://www.iperal.it/promozioni/\", waiting until \"domcontentloaded\"\n"
+      ]
     },
     "gigante": {
       "store": "Il Gigante Cernusco sul Naviglio",
@@ -65,9 +57,9 @@
     },
     "lidl": {
       "store": "Lidl Pioltello - Via Giorgio Amendola 13",
-      "documents": 56,
-      "assets": 130,
-      "offers": 1,
+      "documents": 62,
+      "assets": 114,
+      "offers": 0,
       "visited_urls": [
         "https://www.lidl.it/s/it-IT/ricerca-negozio/pioltello-mi/via-giorgio-amendola-13/",
         "https://www.lidl.it/",
@@ -75,18 +67,18 @@
         "https://www.lidl.it/c/cibo-e-bevande/s10068374",
         "https://www.lidl.it/h/formaggi-latticini-e-uova/h10095761",
         "https://www.lidl.it/h/bevande/h10071022",
-        "https://www.lidl.it/l/it/volantini/offerte-valide-dal-10-12-al-16-12-volantino-settimanale-KA/view/flyer/page/1",
         "https://www.lidl.it/l/it/volantini/offerte-valide-dal-17-12-al-27-12-volantino-settimanale-KA/view/flyer/page/1",
         "https://www.lidl.it/l/it/volantini/ispirazioni-idee-e-novita-godersi-il-natale-vale-davvero/view/flyer/page/1",
         "https://www.lidl.it/l/it/volantini/scopri-tutte-le-offerte-il-tuo-inverno-vale-davvero/view/flyer/page/1",
         "https://www.lidl.it/l/it/volantini/prezzi-bloccati-fino-a-fine-anno-a-natale-da-lidl-scendono-i-prezzi/view/flyer/page/1",
-        "https://www.lidl.it/l/it/volantini/offerte-valide-dal-10-12-al-16-12-fresca-e-conveniente/view/flyer/page/1",
         "https://www.lidl.it/l/it/volantini/offerte-valide-dal-17-12-al-27-12-fresca-e-conveniente/view/flyer/page/1",
-        "https://www.lidl.it/l/it/volantini/fatti-numeri-e-storie-magazine-di-sostenibilita/view/flyer/page/1",
-        "https://www.lidl.it/l/it/volantini/mercatini-e-wellness-lidl-viaggi/view/flyer/page/1",
         "https://www.lidl.it/l/it/volantini/i-viaggi-del-mese-lidl-viaggi-728e17/view/flyer/page/1",
-        "https://accounts.lidl.com/Account/Login?ReturnUrl=%2Fconnect%2Fauthorize%2Fcallback%3Fcountry_code%3DIT%26response_type%3Dcode%26client_id%3Ditalyretailclient%26scope%3Dopenid%2520profile%2520Lidl.Authentication%2520offline_access%26state%3D7PxsU0X3OL9lQ9CtgNhWb9gUYXy4rTQfqMAtIaLS4yU%253D%26redirect_uri%3Dhttps%253A%252F%252Fwww.lidl.it%252Fuser-api%252Fsignin-oidc%26nonce%3DYIjtQwcmrcsxgQ-uT0rloh2qkUpfbgh_d0FQCjJLE5A%26code_challenge%3DGJpxYBHzQ579TaBy897TobmoTPlOAgEA42QsSYSO9hg%26code_challenge_method%3DS256%26step%3Dlogin%26language%3Dit-IT%26transaction_id%3D02b780da-9a89-4af9-9d42-6ac309d7bac6#login",
-        "https://www.lidl.it/c/store/super-offerte-kw-50-26/a10108362"
+        "https://accounts.lidl.com/Account/Login?ReturnUrl=%2Fconnect%2Fauthorize%2Fcallback%3Fcountry_code%3DIT%26response_type%3Dcode%26client_id%3Ditalyretailclient%26scope%3Dopenid%2520profile%2520Lidl.Authentication%2520offline_access%26state%3DnBkswJcZqK56rQs0YZ7WN8B6nM8NWBvKvx0bckxdJZA%253D%26redirect_uri%3Dhttps%253A%252F%252Fwww.lidl.it%252Fuser-api%252Fsignin-oidc%26nonce%3DLBG_9-URwuty0fiUqhyhyRbJHg_oncnVvfiY-BZmxHk%26code_challenge%3D1hwp2_mWhLpalD617yLMBA7DtlJgLpos1VNqGR5BM7o%26code_challenge_method%3DS256%26step%3Dlogin%26language%3Dit-IT%26transaction_id%3Df078004d-acca-4615-bfbf-2c9a3c67a3a9",
+        "https://www.lidl.it/c/store/lidl-mega-offerte-kw-51-26/a10109223",
+        "https://www.lidl.it/l/it/volantini/offerte-valide-dal-17-12-al-27-12-volantino-settimanale-NAZ-ASS/view/flyer/page/1",
+        "https://lidl.everli.com/",
+        "https://www.lidl.it/c/newsletter/s10017039",
+        "https://www.lidl.it/p/let-s-have-a-party-bocconcini-di-formaggio/p11029431#searchTrackingMasterId=Product.11029431&searchTrackingTitle=Bocconcini+di+formaggio&searchTrackingPageSize=48&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.11029431&searchTrackingOrigPos=1&searchTrackingPos=1&searchTrackingOrigPageSize=48&searchTrackingChannel=IT&list=/h/formaggi-latticini-e-uova/h10095761"
       ],
       "errors": []
     }
