@@ -1,5 +1,5 @@
 {
-  "run_date": "2026-12-28",
+  "run_date": "2026-12-31",
   "sources": {
     "esselunga": {
       "store": "Esselunga Pioltello",
@@ -51,8 +51,8 @@
     },
     "md": {
       "store": "MD Cernusco sul Naviglio - Via Torino 45",
-      "documents": 1,
-      "assets": 0,
+      "documents": 13,
+      "assets": 23,
       "offers": 0,
       "visited_urls": [
         "https://www.mdspa.it/volantino/"
@@ -61,8 +61,8 @@
     },
     "lidl": {
       "store": "Lidl Pioltello - Via Giorgio Amendola 13",
-      "documents": 63,
-      "assets": 112,
+      "documents": 66,
+      "assets": 93,
       "offers": 0,
       "visited_urls": [
         "https://www.lidl.it/s/it-IT/ricerca-negozio/pioltello-mi/via-giorgio-amendola-13/",
@@ -76,13 +76,13 @@
         "https://www.lidl.it/l/it/volantini/scopri-tutte-le-offerte-il-tuo-inverno-vale-davvero/view/flyer/page/1",
         "https://www.lidl.it/l/it/volantini/i-viaggi-del-mese-lidl-viaggi-728e17/view/flyer/page/1",
         "https://www.lidl.it/l/it/volantini/wellness-lidl-viaggi/view/flyer/page/1",
-        "https://accounts.lidl.com/Account/Login?ReturnUrl=%2Fconnect%2Fauthorize%2Fcallback%3Fcountry_code%3DIT%26response_type%3Dcode%26client_id%3Ditalyretailclient%26scope%3Dopenid%2520profile%2520Lidl.Authentication%2520offline_access%26state%3DVNvxZllziqg_BfeIL3hcP7uXMG61euPQM_TzyYQ5rbg%253D%26redirect_uri%3Dhttps%253A%252F%252Fwww.lidl.it%252Fuser-api%252Fsignin-oidc%26nonce%3DmQA61FlZdr0pGT9hUAnCAFhGoXnD0dfbWR8RfjhXpRE%26code_challenge%3D8BfwTpC4hJPwuLjzPTAdu12NTGD_hO5NcjMWoDaV3kU%26code_challenge_method%3DS256%26step%3Dlogin%26language%3Dit-IT%26transaction_id%3Dbcc7f5af-cced-40ef-8ca4-ba01329ecccf#login",
-        "https://www.lidl.it/c/store/lidl-mega-offerte-kw-53-26/a10109459",
+        "https://accounts.lidl.com/Account/Login?ReturnUrl=%2Fconnect%2Fauthorize%2Fcallback%3Fcountry_code%3DIT%26response_type%3Dcode%26client_id%3Ditalyretailclient%26scope%3Dopenid%2520profile%2520Lidl.Authentication%2520offline_access%26state%3DNXF_DWg7h8F8RVYy7NO-mCbStVuTeKWalje9eouzeCY%253D%26redirect_uri%3Dhttps%253A%252F%252Fwww.lidl.it%252Fuser-api%252Fsignin-oidc%26nonce%3DSQnVwSoDqb0Za04-EPiplq6NmVa-huEoSHXbpKmbye8%26code_challenge%3D1E3igW3LgaO-F3Mqb3dUP19yiZhy4yb1EpLZzK6EWdQ%26code_challenge_method%3DS256%26step%3Dlogin%26language%3Dit-IT%26transaction_id%3Da9ce74a8-0f22-4bfc-96a8-106f66a08e66#login",
         "https://www.lidl.it/l/it/volantini/offerte-valide-dal-28-12-al-6-01-volantino-settimanale-NAZ-MSB-ASS/view/flyer/page/1",
         "https://lidl.everli.com/",
         "https://www.lidl.it/c/newsletter/s10017039",
         "https://www.lidl.it/p/preparazione-vegana-spalmabile/p11000097#searchTrackingMasterId=Product.11000097&searchTrackingTitle=Preparazione+vegana+spalmabile&searchTrackingPageSize=48&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.11000097&searchTrackingOrigPos=1&searchTrackingPos=1&searchTrackingOrigPageSize=48&searchTrackingChannel=IT&list=/h/formaggi-latticini-e-uova/h10095761",
-        "https://www.lidl.it/p/milbona-high-protein-bevanda-xxl/p11005482#searchTrackingMasterId=Product.11005482&searchTrackingTitle=High+Protein+bevanda+XXL&searchTrackingPageSize=48&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.11005482&searchTrackingOrigPos=1&searchTrackingPos=2&searchTrackingOrigPageSize=48&searchTrackingChannel=IT&list=/h/formaggi-latticini-e-uova/h10095761"
+        "https://www.lidl.it/p/milbona-high-protein-bevanda-xxl/p11005482#searchTrackingMasterId=Product.11005482&searchTrackingTitle=High+Protein+bevanda+XXL&searchTrackingPageSize=48&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.11005482&searchTrackingOrigPos=1&searchTrackingPos=2&searchTrackingOrigPageSize=48&searchTrackingChannel=IT&list=/h/formaggi-latticini-e-uova/h10095761",
+        "https://www.lidl.it/p/milbona-scamorza/p11040794#searchTrackingMasterId=Product.11040794&searchTrackingTitle=Scamorza&searchTrackingPageSize=48&searchTrackingPage=1&searchTrackingEvent=click&searchTrackingId=Product.11040794&searchTrackingOrigPos=1&searchTrackingPos=3&searchTrackingOrigPageSize=48&searchTrackingChannel=IT&list=/h/formaggi-latticini-e-uova/h10095761"
       ],
       "errors": []
     }
